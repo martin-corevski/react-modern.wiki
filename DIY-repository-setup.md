@@ -14,7 +14,7 @@ npm i @material-ui/core typeface-roboto @material-ui/icons
 # Or with yarn
 yarn add @material-ui/core typeface-roboto @material-ui/icons
 ```
-- By installing and using **Material-UI** you won't need **isomorphic-style-loader** most of the time because MUI has its own **HOC withStyles* which take the critical CSS and drops it as style inside the head tag.
+- By installing and using **Material-UI** you won't need **isomorphic-style-loader** most of the time because MUI has its own **HOC withStyles** which takes the critical CSS and drops it as style inside the head tag.
 
 - [react-helmet](https://github.com/nfl/react-helmet)
 - [react-ga](https://github.com/react-ga/react-ga)
