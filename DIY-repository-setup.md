@@ -69,3 +69,35 @@ yarn add ignore-loader -D
 }
 ```
 - Inspired by [this SO answer](https://stackoverflow.com/a/39886771/9670269) I am ignoring all the font types that Material-UI isn't using. Material-UI uses Roboto 300, 400 and 500, [docs reference](https://material-ui.com/style/typography/#install-with-a-href-https-www-npmjs-com-package-typeface-roboto-npm-a-).
+
+- Using the **isomorphic-style-loader** you can load the fonts, create an **SCSS file** for one of the top-level components, in this case, I chose the **App component**. In this case, the ContextProvider is used as a wrapper for the App component inside the index.js file.
+- Create the **App.scss** file:
+```
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Roboto'),
+    url('/assets/fonts/roboto-latin-300.woff2') format('woff2'),
+    url('/assets/fonts/roboto-latin-300.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Roboto'),
+    url('/assets/fonts/roboto-latin-400.woff2') format('woff2'),
+    url('/assets/fonts/roboto-latin-400.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Roboto'),
+    url('/assets/fonts/roboto-latin-500.woff2') format('woff2'),
+    url('/assets/fonts/roboto-latin-500.woff') format('woff');
+}
+```
+- Then import it as styles in App.js and use the isomorphic-style-loader HOC withStyles. See this [github issue comment](https://github.com/kriasoft/react-starter-kit/issues/1276#issuecomment-303310104) and more on [webfont optimization](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization). 
