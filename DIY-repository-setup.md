@@ -77,8 +77,7 @@ yarn add ignore-loader -D
   font-family: 'Roboto';
   font-style: normal;
   font-weight: 300;
-  src: local('Roboto'),
-    url('/assets/fonts/roboto-latin-300.woff2') format('woff2'),
+  src: url('/assets/fonts/roboto-latin-300.woff2') format('woff2'),
     url('/assets/fonts/roboto-latin-300.woff') format('woff');
 }
 
@@ -86,8 +85,7 @@ yarn add ignore-loader -D
   font-family: 'Roboto';
   font-style: normal;
   font-weight: 400;
-  src: local('Roboto'),
-    url('/assets/fonts/roboto-latin-400.woff2') format('woff2'),
+  src: url('/assets/fonts/roboto-latin-400.woff2') format('woff2'),
     url('/assets/fonts/roboto-latin-400.woff') format('woff');
 }
 
@@ -95,8 +93,7 @@ yarn add ignore-loader -D
   font-family: 'Roboto';
   font-style: normal;
   font-weight: 500;
-  src: local('Roboto'),
-    url('/assets/fonts/roboto-latin-500.woff2') format('woff2'),
+  src: url('/assets/fonts/roboto-latin-500.woff2') format('woff2'),
     url('/assets/fonts/roboto-latin-500.woff') format('woff');
 }
 ```
